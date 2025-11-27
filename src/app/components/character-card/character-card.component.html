@@ -1,0 +1,9 @@
+<div class="card shadow p-3">
+  <figure>
+    <img class="images" [src]="character?.image">
+  </figure>
+  <h3>{{character?.name}}</h3>
+  <p>{{character?.gender}}</p>
+  <button [routerLink]="['/character', character?.id]" class="btn btn-warning">Ver detalle</button>
+
+</div>

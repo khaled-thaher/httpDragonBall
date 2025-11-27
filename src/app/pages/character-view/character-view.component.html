@@ -1,0 +1,17 @@
+<section class="mt-3">
+  <div class="row">
+    <figure class="col-12 col-md-3">
+      <img class="img-fluid" [src]="character?.image">
+    </figure>
+    <div class="content col-12 col-md-9">
+      <h1>{{character?.name}}</h1>
+      <hr>
+      <p>Genero: <strong>{{character?.gender}}</strong></p>
+      <p>KI: <strong>{{character?.ki}}</strong></p>
+      <p>Máximo Ki: <strong>{{character?.maxKi}}</strong></p>
+      <hr>
+      <p>Especie: <strong>{{character?.race}}</strong></p>
+      <button class="btn btn-warning" [routerLink]="['/home']">Volver a listado</button>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,11 @@
+<div class="buttons d-flex justify-content-between mt-3">
+  <button class="btn btn-warning" (click)="gotoPrevPage()">PREV</button>
+  <button class="btn btn-warning" (click)="gotoNextPage()">NEXT</button>
+</div>
+<section class="row g-3 mt-2 mb-5">
+  @for(character of arrCharacters; track character.id){
+  <article class="col-12 col-md-6 col-lg-4">
+    <app-character-card [character]="character"></app-character-card>
+  </article>
+  }
+</section>

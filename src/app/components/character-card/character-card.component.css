@@ -1,0 +1,7 @@
+.images {
+  height: 400px;
+  object-fit: contain;
+  width: 200px;
+  margin: 0 auto;
+  display: block;
+}
